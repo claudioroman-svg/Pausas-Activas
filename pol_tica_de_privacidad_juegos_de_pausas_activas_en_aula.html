@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Política de Privacidad y Términos de Uso de la aplicación Juegos de Pausas Activas en Aula, creada por Profesor EFI Claudio Román Calderón." />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>Política de Privacidad — Juegos de Pausas Activas en Aula</title>
+  <style>
+    /* ==========================================================================
+       Variables y estilos base (100% autónomos, sin dependencias externas)
+       ========================================================================== */
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-soft: #eef2ff;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Encabezado degradado consistente con la app */
+    .hero {
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 58%, #10b981 100%);
+      color: #ffffff;
+      padding: 3.25rem 1.25rem 4.5rem;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 4vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Contenedor principal */
+    .container {
+      max-width: 820px;
+      margin: -2.5rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(1.5rem, 4vw, 2.5rem);
+      box-shadow: 0 12px 30px -12px rgba(15, 23, 42, 0.08);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Resumen rápido de privacidad */
+    .summary-box {
+      background: var(--emerald-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 2rem;
+    }
+
+    .summary-box h2 {
+      color: #065f46;
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+
+    .summary-item {
+      background: #ffffff;
+      border: 1px solid #d1fae5;
+      border-radius: 12px;
+      padding: 0.65rem 0.85rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #064e3b;
+    }
+
+    /* Metadatos del documento */
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .meta-bar strong {
+      color: var(--text);
+    }
+
+    /* Tipografía de secciones */
+    section {
+      margin-bottom: 1.85rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2.section-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 0.85rem 1.35rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* Bloque de aviso docente */
+    .notice-box {
+      background: var(--amber-soft);
+      border: 1px solid var(--amber-border);
+      border-radius: 14px;
+      padding: 1rem 1.2rem;
+      font-size: 0.9rem;
+      color: #78350f;
+      margin-top: 0.75rem;
+    }
+
+    /* Tarjeta de soporte y contacto */
+    .contact-card {
+      background: var(--primary-soft);
+      border: 1px solid #c7d2fe;
+      border-radius: 16px;
+      padding: 1.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #312e81;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #4338ca;
+    }
+
+    .btn-contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.75rem 1.25rem;
+      border-radius: 12px;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-contact:hover {
+      background: #4338ca;
+    }
+
+    .btn-contact:active {
+      transform: translateY(1px);
+    }
+
+    /* Pie de página */
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      padding: 0 1rem 2.5rem;
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+
+    /* Soporte para impresión */
+    @media print {
+      .hero {
+        background: #4f46e5 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 1.5rem 1rem 2rem;
+      }
+      .container {
+        margin-top: 1rem;
+      }
+      .card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">Documento Legal Oficial · Play Store &amp; App Store</span>
+      <h1>Política de Privacidad</h1>
+      <p>Aplicación <strong>Juegos de Pausas Activas en Aula</strong> — Herramienta pedagógica para docentes, educadores y monitores escolares.</p>
+    </div>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="container">
+
+    <!-- Tarjeta Política de Privacidad -->
+    <article class="card">
+      <div class="meta-bar">
+        <div><strong>Aplicación:</strong> Juegos de Pausas Activas en Aula</div>
+        <div><strong>Titular:</strong> Profesor EFI Claudio Román Calderón</div>
+        <div><strong>Última actualización:</strong> Noviembre de 2026</div>
+        <div><strong>País:</strong> Chile</div>
+      </div>
+
+      <!-- Resumen rápido -->
+      <div class="summary-box">
+        <h2>🔒 Resumen Rápido de Privacidad</h2>
+        <p style="margin-bottom:0; color:#065f46; font-size:0.9rem;">
+          Respetamos completamente tu privacidad. Esta aplicación funciona de manera local en tu dispositivo y no recolecta información personal.
+        </p>
+        <div class="summary-grid">
+          <div class="summary-item">✓ Sin registro ni contraseñas</div>
+          <div class="summary-item">✓ Cero recopilación de datos</div>
+          <div class="summary-item">✓ Sin rastreadores ni anuncios</div>
+          <div class="summary-item">✓ Datos guardados solo en tu equipo</div>
+        </div>
+      </div>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">1</span> Propósito de la aplicación</h2>
+        <p>
+          <strong>Juegos de Pausas Activas en Aula</strong> es una aplicación educativa diseñada como apoyo pedagógico para profesores de Educación Física, docentes de aula, educadores de párvulos y monitores recreativos, facilitando la planificación y ejecución de dinámicas y pausas activas escolares.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">2</span> Información que NO recopilamos</h2>
+        <p>
+          Esta aplicación <strong>no recopila, almacena, transmite ni comparte datos personales</strong> de los usuarios ni de estudiantes en servidores externos. En particular, la aplicación no solicita ni accede a:
+        </p>
+        <ul>
+          <li>Nombre, correo electrónico, número telefónico ni datos de cuenta o inicio de sesión.</li>
+          <li>Ubicación geográfica (GPS), cámara, micrófono, fotografías ni lista de contactos.</li>
+          <li>Identificadores publicitarios ni historial de navegación fuera de la app.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">3</span> Almacenamiento local en el dispositivo</h2>
+        <p>
+          Para ofrecer una mejor experiencia de uso en clases, la aplicación utiliza únicamente la memoria local del propio dispositivo (<code>localStorage</code>) para recordar:
+        </p>
+        <ul>
+          <li>Los juegos marcados como <strong>Favoritos</strong>.</li>
+          <li>El registro de actividades marcadas como <strong>Ya Jugadas</strong>.</li>
+          <li>Los nombres y puntajes temporales del <strong>Marcador de Equipos</strong>.</li>
+        </ul>
+        <p>
+          Esta información permanece exclusivamente en el dispositivo del usuario, nunca se envía a terceros y se elimina automáticamente al borrar los datos de la aplicación o desinstalarla.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">4</span> Servicios de terceros y publicidad</h2>
+        <p>
+          <strong>Juegos de Pausas Activas en Aula</strong> no integra redes de publicidad invasiva, herramientas de seguimiento analítico de terceros ni vende o cede información a ninguna entidad externa.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">5</span> Privacidad infantil y público objetivo</h2>
+        <p>
+          La aplicación está concebida exclusivamente como una herramienta profesional de consulta y apoyo para <strong>adultos (docentes, educadores y monitores)</strong>. No está dirigida a la recolección de datos de menores de edad ni contiene formularios, chats o interacciones sociales en línea.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title"><span class="section-num">6</span> Cambios en esta Política de Privacidad</h2>
+        <p>
+          El titular podrá actualizar esta Política de Privacidad cuando sea necesario para reflejar mejoras en la aplicación o requisitos legales de Google Play Store y Apple App Store. Cualquier modificación será publicada en esta misma página indicando la fecha de última actualización.
+        </p>
+      </section>
+    </article>
+
+    <!-- Tarjeta Términos de Uso y Propiedad Intelectual -->
+    <article class="card">
+      <section>
+        <h2 class="section-title"><span class="section-num">®</span> Derechos de Autor y Términos de Uso</h2>
+        <p>
+          <strong>© 2026 Profesor EFI Claudio Román Calderón. Todos los derechos reservados.</strong>
+        </p>
+        <p>
+          La aplicación <em>Juegos de Pausas Activas en Aula</em>, incluyendo su código fuente, interfaz, compilación pedagógica de 110 dinámicas, ilustraciones animadas y herramientas interactivas, se encuentra protegida por la <strong>Ley N° 17.336 sobre Propiedad Intelectual de Chile</strong> y los tratados internacionales vigentes. Queda prohibida su reproducción comercial, distribución no autorizada o apropiación como obra propia sin permiso escrito del titular.
+        </p>
+        <div class="notice-box">
+          <strong>Supervisión docente y seguridad:</strong> Las dinámicas propuestas tienen carácter educativo y referencial. Corresponde al docente o adulto responsable evaluar las condiciones del espacio físico (aula o patio), despejar obstáculos y adaptar cada actividad a la edad y condición física de los participantes.
+        </div>
+      </section>
+
+      <section style="margin-top: 1.75rem;">
+        <div class="contact-card">
+          <div>
+            <h3>¿Dudas, soporte o consultas legales?</h3>
+            <p>Escribe directamente al titular y desarrollador de la aplicación.</p>
+          </div>
+          <a class="btn-contact" href="mailto:claudioromancalderon85@gmail.com?subject=Consulta%20App%20Juegos%20de%20Pausas%20Activas%20en%20Aula">
+            ✉️ claudioromancalderon85@gmail.com
+          </a>
+        </div>
+      </section>
+    </article>
+
+  </main>
+
+  <footer>
+    <p><strong>Juegos de Pausas Activas en Aula</strong> · Versión 1.0.0</p>
+    <p>© 2026 Profesor EFI Claudio Román Calderón · Todos los derechos reservados · Chile</p>
+  </footer>
+
+</body>
+</html>
