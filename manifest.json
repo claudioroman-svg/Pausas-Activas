@@ -1,0 +1,29 @@
+{
+  "id": "/Pausas-Activas/",
+  "name": "Juegos de Pausas Activas en Aula",
+  "short_name": "Pausas Activas",
+  "description": "110 dinámicas y pausas activas escolares animadas por Profesor EFI Claudio Román Calderón",
+  "start_url": "/Pausas-Activas/",
+  "scope": "/Pausas-Activas/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "lang": "es-CL",
+  "dir": "ltr",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
